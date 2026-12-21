@@ -241,3 +241,10 @@ footer .btn.ghost,footer .btn.ghost:hover{color:var(--ink)}
   .caret{animation:blink 1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
 }
+/* Smaller, proportional profile card */
+.profile{max-width:290px;justify-self:center}
+.profile .photo{aspect-ratio:1/1}
+.profile .photo img{object-position:50% 18%}
+.profile dl{font-size:13.5px;padding:8px 16px 12px}
+.profile dl div{grid-template-columns:5.8em minmax(0,1fr)}
+@media(max-width:860px){.profile{max-width:290px}}
