@@ -4,21 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fuad Fajri — Product &amp; Technical Project Manager</title>
-<meta name="description" content="Product &amp; Technical Project Manager with 9+ years leading high-impact integrations at Telkomsel, now shipping consumer products as a PM. Based in Bali, open to remote and hybrid roles.">
+<meta name="description" content="Product &amp; Technical Project Manager with 9+ years leading high-impact integrations at Telkomsel, now shipping iOS apps: one as PM of a four-person team, one solo. Based in Bali, open to remote and hybrid roles.">
 <meta property="og:title" content="Fuad Fajri — Product &amp; Technical Project Manager">
-<meta property="og:description" content="Product &amp; Technical Project Manager with 9+ years leading high-impact integrations at Telkomsel, now shipping consumer products as a PM. Based in Bali, open to remote and hybrid roles.">
+<meta property="og:description" content="Product &amp; Technical Project Manager with 9+ years leading high-impact integrations at Telkomsel, now shipping iOS apps: one as PM of a four-person team, one solo. Based in Bali, open to remote and hybrid roles.">
 <meta property="og:image" content="https://fuadfajri.github.io/a-day/shots/today.png">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <style>
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:26px}
-.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.skills span{font-size:14px;font-weight:600;padding:7px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line)}
-.thumb{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;margin-bottom:16px;max-height:220px;object-fit:cover;object-position:top}
-.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:26px}
-.how .card h3{font-size:17px}
+.masthead h1{margin:6px 0 0}
+.masthead .hero{align-items:end}
+.card-info{border:1px solid var(--line);box-shadow:5px 5px 0 var(--line);background:#fff;font-size:17px}
+.card-info .k{font:13px var(--mono);text-transform:uppercase;background:var(--gray);border-bottom:1px solid var(--line);padding:7px 16px}
+.card-info dl{margin:0;padding:6px 16px 10px}
+.card-info dl div{display:grid;grid-template-columns:7.5em 1fr;gap:10px;padding:7px 0;border-bottom:1px dotted var(--hair)}
+.card-info dl div:last-child{border-bottom:0}
+.card-info dt{font:13px/1.9 var(--mono);text-transform:uppercase;color:var(--mute)}
+.card-info dd{margin:0}
+.cards{align-items:start}
+.stat .n{white-space:nowrap;font-size:clamp(26px,2.6vw,31px)}
+.masthead .lede{max-width:46ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0;margin-top:22px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.stats .stat{border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.skills{margin-top:6px;line-height:1.9}
+.skills span:not(:last-child)::after{content:" · ";color:var(--mute)}
+.thumbs{display:flex;gap:12px;margin-bottom:16px;background:var(--gray);border:1px solid var(--hair);padding:14px 14px 0;overflow:hidden;height:200px}
+.thumbs img{width:42%;height:auto;align-self:flex-start;border-radius:16px 16px 0 0;border:4px solid #111;border-bottom:0}
+.batu-mark{display:flex;align-items:flex-end;justify-content:center;gap:0;height:200px;margin-bottom:16px;background:var(--gray);border:1px solid var(--hair);position:relative;overflow:hidden}
+.batu-mark .disk{width:62%;height:140px;border:1px solid #111;border-bottom:0;background:#fff;position:relative;padding:12px 14px;font:12px/1.4 var(--mono)}
+.batu-mark .bar{height:22px;border:1px solid #111;margin:8px 0 6px;display:flex}
+.batu-mark .bar i{display:block;height:100%}
+.batu-mark .bar .u{width:58%;background:repeating-linear-gradient(45deg,#111 0 2px,#fff 2px 6px)}
+.batu-mark .bar .r{width:22%;background:var(--hl);border-left:1px solid #111;border-right:1px solid #111}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px;margin-top:22px}
+.how h3{font-size:19px}
+.how p{font-size:17.5px}
+.how .num{font:13px var(--mono);color:var(--acc)}
+.contact-line{font-family:var(--mono);font-size:15px}
 </style>
 </head>
 <body>
@@ -28,88 +49,99 @@
   <a href="#impact">Impact</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#how">How I work</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
 </div></nav>
 
-<header class="band"><div class="wrap">
-  <p class="mute small" style="margin-bottom:10px">Product &amp; Technical Project Manager · Bali, Indonesia</p>
-  <h1>Fuad Fajri: I turn business problems into shipped systems</h1>
-  <p class="lede">9+ years leading high-impact integrations at Telkomsel, now shipping consumer products as a PM. Based in Bali, open to remote and hybrid roles.</p>
-  <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+<header class="band masthead"><div class="wrap hero"><div>
+  <p class="kicker">Product &amp; Technical Project Manager · Bali, Indonesia</p>
+  <h1>Fuad Fajri</h1>
+  <p class="lede">I turn business problems into shipped systems. 9+ years leading high-impact integrations at Telkomsel, now shipping iOS apps: one as PM of a four-person team, one solo. Open to remote and hybrid roles.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
     <a class="btn" href="a-day/">Read the A Day case study</a>
     <a class="btn ghost" href="mailto:fuadfajri@gmail.com">Email me</a>
-    <span class="mute small">fuadfajri@gmail.com</span>
+    <span class="contact-line">fuadfajri@gmail.com</span>
   </div>
+  </div>
+  <aside class="card-info">
+    <div class="k">About this page</div>
+    <dl>
+      <div><dt>Role</dt><dd>Product &amp; Technical PM</dd></div>
+      <div><dt>Based in</dt><dd>Bali, Indonesia (UTC+8)</dd></div>
+      <div><dt>Looking for</dt><dd>Remote or hybrid roles</dd></div>
+      <div><dt>Shipping</dt><dd><a href="a-day/">A Day</a> and <a href="#batu">Batu</a>, both on the App Store</dd></div>
+    </dl>
+  </aside>
 </div></header>
 
-<section class="band zone" id="impact"><div class="wrap">
+<section class="band" id="impact"><div class="wrap">
   <h2>Selected impact</h2>
   <div class="stats">
     <div class="stat"><div class="n">~2B IDR / day</div><div class="d">Google Direct Carrier Billing integration I led end to end at Telkomsel</div></div>
-    <div class="stat"><div class="n">1B+ IDR / day</div><div class="d">Micro-loan product I scoped — requirements and technical design</div></div>
+    <div class="stat"><div class="n">1B+ IDR / day</div><div class="d">Micro-loan product I scoped: requirements and technical design</div></div>
     <div class="stat"><div class="n">50+ providers</div><div class="d">Third-party providers migrated at 99.9% availability (6k TPS)</div></div>
-    <div class="stat"><div class="n">A Day</div><div class="d">iOS app I shipped as PM, live on the App Store</div></div>
+    <div class="stat"><div class="n">2 apps live</div><div class="d">On the App Store: A Day as PM of a team, Batu built and shipped solo</div></div>
   </div>
 </div></section>
 
 <section class="band" id="work"><div class="wrap">
-  <h2>Case studies</h2>
+  <h2>Work</h2>
   <div class="cards">
-    <a class="card" href="a-day/" style="text-decoration:none;color:inherit;display:block">
-      <img class="thumb" src="a-day/shots/today.png" alt="A Day app screenshot: Today gallery with countdown timers on each photo">
-      <div class="k">iOS · Live on the App Store</div>
+    <a class="card" href="a-day/">
+      <div class="k">iOS · Team of 4 · Live on the App Store</div>
+      <div class="thumbs"><img src="a-day/shots/today.png" alt="A Day: Today gallery with countdown timers on each photo"><img src="a-day/shots/camera.png" alt="A Day: camera view with a 10 of 24 counter"></div>
       <h3>A Day: a privacy-first temporary camera</h3>
-      <p>PM for a 4-person team. Research with 7 interviews, positioning, roadmap trade-offs and release — read the full case study →</p>
+      <p>PM for a four-person team. Research with 7 interviews, positioning, roadmap trade-offs and release. Read the full case study →</p>
     </a>
-    <div class="card soon">
-      <div class="k">In progress · iOS · Solo product</div>
-      <h3>Batu (working name)</h3>
-      <p>An emergency storage buffer for iPhone. Batu sets space aside in advance and gives it back in one tap when your phone is full at the worst moment.</p>
-      <ul class="clean small" style="margin-top:10px">
+    <div class="card" id="batu">
+      <div class="k">iPhone · iPad · Mac · Solo · Live on the App Store</div>
+      <div class="batu-mark" aria-hidden="true"><div class="disk">STORAGE<div class="bar"><i class="u"></i><i class="r"></i></div>used &nbsp;<mark>reserved by Batu</mark>&nbsp; free<br><br>&gt; release_ <span style="color:var(--acc)">one tap</span></div></div>
+      <h3>Batu: Storage Reserve <span class="new">New</span></h3>
+      <p>Running out of space is never convenient: the update that won't fit, the video you can't record. Batu sets storage aside in advance, as a percentage or a fixed size, and gives it back in one tap when you need it.</p>
+      <ul class="clean" style="font-size:17px">
+        <li><b>Origin:</b> grew out of a discovery I made during my capstone at Apple Developer Academy, then built and shipped on my own.</li>
         <li><b>Positioning:</b> the closest competitor sells the same mechanism as a developer testing tool; Batu reframes it for everyday users who need space right now.</li>
-        <li><b>Trade-off:</b> free reserves expire after ~30 days instead of 7, so users feel the payoff before anything is taken away; Pro removes the expiry.</li>
-        <li><b>Built with Claude Code</b>; chunk-based reserves so resizing never leaves the user without a buffer.</li>
+        <li><b>Scope discipline:</b> it does one thing. No scanning, cleaning or deleting files, and no account, ads, analytics or tracking.</li>
+        <li><b>Shipping:</b> built with Claude Code; v1.1.0 (Nov 2026) added an optional reminder, at most every couple of months.</li>
       </ul>
+      <p style="margin:14px 0 0"><a href="https://apps.apple.com/id/app/batu-storage-reserve/id6825723999?l=id">View Batu on the App Store ↗</a></p>
     </div>
   </div>
-  <p class="mute small" style="margin-top:14px">Also in progress: a case study on the enterprise billing integration at Telkomsel.</p>
+  <p class="mute small" style="margin-top:22px">Also in progress: a case study on the enterprise billing integration at Telkomsel.</p>
 </div></section>
 
-<section class="band zone" id="experience"><div class="wrap">
+<section class="band" id="experience"><div class="wrap">
   <h2>Experience</h2>
   <ol class="tl">
-    <li><span class="d">Feb 2025 – Dec 2025</span><br><b>Apple Developer Academy @ BINUS, Bali</b> — Technical Project Manager / Graduate</li>
-    <li><span class="d">Mar 2022 – Aug 2022</span><br><b>Motiolabs</b> — Backend Developer (part-time): backend for a digital learning platform used by 20,000+ employees</li>
-    <li><span class="d">Mar 2018 – Jul 2021</span><br><b>Telkomsel</b> — IT Officer, Business Incubation Support: API Marketplace migration, micro-loan product design, technical audits and liaison for TINC incubator startups</li>
-    <li><span class="d">Jan 2013 – Feb 2018</span><br><b>Telkomsel</b> — IT Staff, Digital &amp; Integration Systems: Google DCB integration, Maxstream launch tech lead, 50+ provider migration, internal wiki and SOPs</li>
-    <li><span class="d">Mar 2012 – Dec 2012</span><br><b>Microelectronics Center, ITB</b> — Researcher</li>
+    <li><span class="d">Feb 2025 – Dec 2025</span><br><b>Apple Developer Academy @ BINUS, Bali</b>: Technical Project Manager / Graduate</li>
+    <li><span class="d">Mar 2022 – Aug 2022</span><br><b>Motiolabs</b>: Backend Developer (part-time), backend for a digital learning platform used by 20,000+ employees</li>
+    <li><span class="d">Mar 2018 – Jul 2021</span><br><b>Telkomsel</b>: IT Officer, Business Incubation Support. API Marketplace migration, micro-loan product design, technical audits and liaison for TINC incubator startups</li>
+    <li><span class="d">Jan 2013 – Feb 2018</span><br><b>Telkomsel</b>: IT Staff, Digital &amp; Integration Systems. Google DCB integration, Maxstream launch tech lead, 50+ provider migration, internal wiki and SOPs</li>
+    <li><span class="d">Mar 2012 – Dec 2012</span><br><b>Microelectronics Center, ITB</b>: Researcher</li>
   </ol>
 </div></section>
 
 <section class="band" id="how"><div class="wrap">
   <h2>How I work</h2>
   <div class="how">
-    <div class="card"><h3>Frame before building</h3><p>Pin down the real problem, pick one focus and back it with evidence before writing a spec.</p></div>
-    <div class="card"><h3>Trade-offs, written down</h3><p>Every call gets a reason on paper. Lock scope, then hold it.</p></div>
-    <div class="card"><h3>AI as leverage</h3><p>Claude, Claude Code and Linear for research, specs and prototyping — more output, same rigor.</p></div>
+    <div><div class="num">01.</div><h3>Frame before building</h3><p>Pin down the real problem, pick one focus and back it with evidence before writing a spec.</p></div>
+    <div><div class="num">02.</div><h3>Trade-offs, written down</h3><p>Every call gets a reason on paper. Lock scope, then hold it.</p></div>
+    <div><div class="num">03.</div><h3>AI as leverage</h3><p>Claude, Claude Code and Linear for research, specs and prototyping: more output, same rigor.</p></div>
   </div>
 </div></section>
 
-<section class="band zone" id="skills"><div class="wrap two">
+<section class="band" id="skills"><div class="wrap two">
   <div>
     <h2>Skills</h2>
-    <div class="skills">
-      <span>Product management</span><span>Roadmapping</span><span>Stakeholder &amp; vendor management</span>
-      <span>Requirements &amp; technical design</span><span>System integration / REST APIs</span>
-      <span>AWS Certified Developer – Associate (2022)</span><span>SQL</span><span>Swift/SwiftUI basics</span>
-    </div>
+    <p class="skills">
+      <span>Product management</span><span>Roadmapping</span><span>Stakeholder &amp; vendor management</span><span>Requirements &amp; technical design</span><span>System integration / REST APIs</span><span>AWS Certified Developer – Associate (2022)</span><span>SQL</span><span>Swift/SwiftUI</span>
+    </p>
   </div>
   <div>
     <h2>Education</h2>
-    <p>Institut Teknologi Bandung — B.Sc. Electrical Engineering (2011)</p>
+    <p>Institut Teknologi Bandung<br>B.Sc. Electrical Engineering (2011)</p>
   </div>
 </div></section>
 
 <footer class="band" id="contact"><div class="wrap">
-  <div><b style="font-family:'Schibsted Grotesk';font-size:18px">Fuad Fajri</b><br><span class="mute small">Product &amp; Technical Project Manager · Bali, Indonesia</span></div>
-  <div class="small"><a href="mailto:fuadfajri@gmail.com">fuadfajri@gmail.com</a> · <a href="https://linkedin.com/in/fuadfajri/">linkedin.com/in/fuadfajri</a></div>
+  <div><b style="font-size:20px">Fuad Fajri</b><br><span class="mute"><a href="mailto:fuadfajri@gmail.com">fuadfajri@gmail.com</a> · <a href="https://linkedin.com/in/fuadfajri/">linkedin.com/in/fuadfajri</a></span><br><span class="mono mute">Last updated: December 2026</span></div>
+  <div class="badges" aria-hidden="true"><span class="badge"><span>HTML</span><span>by hand</span></span><span class="badge"><span>Best viewed</span><span>any browser</span></span></div>
 </div></footer>
 
 </body>
