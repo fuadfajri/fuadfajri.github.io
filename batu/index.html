@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batu: Storage Reserve — Product Case Study by Fuad Fajri</title>
+<meta name="description" content="How I took Batu, an app that holds storage in reserve for when your phone is full, from a capstone discovery to the App Store on my own.">
+<meta property="og:title" content="Batu: Storage Reserve — Product Case Study by Fuad Fajri">
+<meta property="og:description" content="How I took Batu, an app that holds storage in reserve for when your phone is full, from a capstone discovery to the App Store on my own.">
+<meta property="og:image" content="https://fuadfajri.github.io/assets/img/og.jpg">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/theme.js" defer></script>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="home" href="../">← Fuad Fajri</a>
+  <a href="#problem">Problem</a><a href="#how">How it works</a><a href="#decisions">Decisions</a><a href="#craft">Craft</a>
+</div></nav>
+
+<header class="band top"><div class="wrap hero">
+  <div>
+    <img class="appicon" src="icon.png" alt="Batu app icon: a smooth black stone beside blades of grass" width="76" height="76">
+    <p class="kick">Product case study · iPhone, iPad, Mac · Live on the App Store</p>
+    <h1>Batu: storage held in reserve for the moment you need it</h1>
+    <p class="lede">A solo product, from a discovery during my Apple Developer Academy capstone to the App Store: positioning, scope, design and release.</p>
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Solo: product, design, build and release</dd></div>
+      <div><dt>Built with</dt><dd>Claude Code as my engineering partner</dd></div>
+      <div><dt>Platforms</dt><dd>iPhone, iPad and Mac, iOS 17+</dd></div>
+      <div><dt>Status</dt><dd>v1.1.0 live since 19 Nov 2026</dd></div>
+    </dl>
+    <a class="btn" href="https://apps.apple.com/id/app/batu-storage-reserve/id6825723999?l=id">View on the App Store ↗</a>
+  </div>
+  <div class="fig phones" aria-label="Batu screenshots">
+    <img class="ph a" src="shots/reserve.jpg" alt="Reserve screen: choose how much space Batu should hold, 11 GB, about 9% of the phone">
+    <img class="ph b" src="shots/home.jpg" alt="Home screen: 1 GB, tucked away. Reserved and ready">
+  </div>
+</div></header>
+
+<section class="band zone" id="problem"><div class="wrap two">
+  <div>
+    <h2>The problem: full storage never picks a good moment</h2>
+    <p>Running out of space is rarely a slow surprise. It shows up as the update that won't install, the video that stops recording, the photo of a moment that won't happen twice. Cleaner apps answer with scanning and deleting, which is the last thing you want to do in that moment.</p>
+    <p>The idea goes back to a discovery from my capstone research at the Apple Developer Academy, which I picked up again and built on my own after the program.</p>
+  </div>
+  <div>
+    <p class="quote">"Set space aside before you need it. Get it back in one tap."</p>
+    <p class="mute small">The whole product in one sentence. Every feature request was checked against it.</p>
+  </div>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div><b>Reserve</b>Pick a size, as a percentage of your storage or a fixed number of GB. Batu holds that much empty room.</div>
+    <div><b>Wait</b>Batu stays put. No scanning, no cleaning, nothing to manage.</div>
+    <div><b>Release</b>When you need the room, one tap gives it back instantly.</div>
+  </div>
+</div></section>
+
+<section class="band zone" id="decisions"><div class="wrap">
+  <h2>Key product decisions</h2>
+  <div class="cards">
+    <div class="card"><div class="k">Positioning</div><h3>Reframe a developer tool for everyone</h3>
+      <p>The closest competitor sells the same mechanism as a testing tool for developers who want to fill a disk. Batu takes it to everyday users who need space right now, with copy and visuals that explain it in one glance.</p></div>
+    <div class="card"><div class="k">Scope</div><h3>Do one thing, on purpose</h3>
+      <p>Batu doesn't scan, clean or delete your files, and it never looks at your photos. Saying no to "cleaner" features keeps the app small (1.5 MB) and easy to trust.</p>
+      <p class="why">Cost: no "free up space" magic to market. The calm, single promise is the pitch instead.</p></div>
+    <div class="card"><div class="k">Privacy</div><h3>Private by default</h3>
+      <p>No account, no ads, no analytics, no tracking. The App Store privacy label reads "Data Not Collected".</p>
+      <p class="why">Cost: no usage data. Feedback comes from people, not dashboards.</p></div>
+    <div class="card"><div class="k">Honesty</div><h3>Say what the system might do</h3>
+      <p>Sometimes the OS keeps freed space for a while, for example a Mac with Time Machine snapshots. Instead of hiding it, Batu tells you, and the space comes back on its own.</p></div>
+    <div class="card"><div class="k">Engineering</div><h3>Chunk-based reserves</h3>
+      <p>The reserve is held in chunks, so resizing it never leaves you without a buffer in between.</p></div>
+    <div class="card"><div class="k">v1.1.0</div><h3>A quiet note, not a nag</h3>
+      <p>If Batu has held your space for a while, it can remind you that it's there, every couple of months at most. It asks first, and can be turned on later from settings.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="craft"><div class="wrap">
+  <h2>Craft: a calm stone, not a dashboard</h2>
+  <p>A storage tool usually looks like a warning light. Batu uses a single black stone, warm paper tones and a serif voice, so the moment of reserving feels like putting something safely aside.</p>
+  <div class="strip" tabindex="0" aria-label="Batu screenshots, scroll sideways">
+    <figure><img src="shots/reserve.jpg" alt="Reserve screen with a percentage or GB toggle and a slider"><figcaption><b>Reserve</b>Percent or GB, with "≈ 9% of your phone" so the number means something.</figcaption></figure>
+    <figure><img src="shots/home.jpg" alt="Home screen: 1 GB, tucked away"><figcaption><b>Home</b>"1 GB, tucked away." One status line and one action.</figcaption></figure>
+    <figure><img src="shots/release.jpg" alt="Release confirmation sheet"><figcaption><b>Release</b>A clear confirmation, because releasing can't be undone.</figcaption></figure>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p class="big"><a href="../#work">← More work from Fuad Fajri</a></p>
+  <div class="ask" style="margin-bottom:30px"><a class="btn" href="mailto:fuadfajri@gmail.com">Email me</a><a class="btn ghost" href="../cv/fuad-fajri-cv.pdf">Download CV (PDF)</a></div>
+  <div class="row"><span><a href="https://linkedin.com/in/fuadfajri/">linkedin.com/in/fuadfajri</a> · Bali, Indonesia</span><div class="themes" role="group" aria-label="Skin"></div><span class="b88" aria-hidden="true"><span>Made with HTML</span><span>Best viewed any browser</span></span></div>
+</div></footer>
+
+</body>
+</html>

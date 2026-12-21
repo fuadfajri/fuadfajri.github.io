@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Play carrier billing at Telkomsel — Case Study by Fuad Fajri</title>
+<meta name="description" content="How I led the integration that let Telkomsel users pay for Google Play with their phone credit, a new revenue stream of about 2 billion IDR a day.">
+<meta property="og:title" content="Google Play carrier billing at Telkomsel — Case Study by Fuad Fajri">
+<meta property="og:description" content="How I led the integration that let Telkomsel users pay for Google Play with their phone credit, a new revenue stream of about 2 billion IDR a day.">
+<meta property="og:image" content="https://fuadfajri.github.io/assets/img/og.jpg">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/theme.js" defer></script>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="home" href="../">← Fuad Fajri</a>
+  <a href="#context">Context</a><a href="#role">My role</a><a href="#flow">The flow</a><a href="#impact">Impact</a><a href="#lessons">Lessons</a>
+</div></nav>
+
+<header class="band top"><div class="wrap hero">
+  <div>
+    <p class="kick">Case study · Telkomsel · 2015</p>
+    <h1>Paying for Google Play with Telkomsel credit</h1>
+    <p class="lede">I led the integration that made Telkomsel credit a payment method on the Google Play Store, opening a new revenue stream at a time when traditional telco revenue was starting to plateau.</p>
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Technical Lead / Project Manager</dd></div>
+      <div><dt>Year</dt><dd>2015</dd></div>
+      <div><dt>Worked with</dt><dd>Business team, system integrators, internal backend, testing, release and ops</dd></div>
+      <div><dt>Result</dt><dd>~2B IDR in revenue per day</dd></div>
+    </dl>
+  </div>
+  <div class="fig phones" aria-label="Google Play checkout with Telkomsel as the payment method, and the SMS receipt">
+    <img class="ph a" src="shots/checkout.png" alt="Google Play checkout with Telkomsel selected as the payment method" style="border:0;background:none;box-shadow:none;width:min(52%,280px)">
+    <img class="ph b" src="shots/sms.png" alt="SMS from TSEL-GOOGLE confirming a Google Play purchase charged to Telkomsel credit" style="border:0;background:none;box-shadow:none;width:min(52%,280px)">
+  </div>
+</div></header>
+
+<section class="band zone" id="context"><div class="wrap two">
+  <div>
+    <h2>Context</h2>
+    <p>Traditional telco revenue was starting to plateau while app stores kept growing. Letting Telkomsel users pay with the credit on their phone gave them a convenient, accessible way to buy apps and in-app items, and gave Telkomsel a share of a growing digital economy.</p>
+  </div>
+  <div>
+    <p class="quote">Objective: a convenient, accessible payment method on Google Play for millions of Telkomsel users.</p>
+  </div>
+</div></section>
+
+<section class="band" id="role"><div class="wrap">
+  <h2>What I did</h2>
+  <div class="cards">
+    <div class="card"><div class="k">Coordination</div><h3>One liaison between business and tech</h3><p>Connected the business team, third-party system integrators and several internal Telkomsel backend systems, and kept every technical requirement tied to a business goal and a user need.</p></div>
+    <div class="card"><div class="k">Cross-functional delivery</div><h3>End to end, across teams</h3><p>Led coordination with testing, release and operations so every component was tested, integrated and ready to launch together.</p></div>
+    <div class="card"><div class="k">Stakeholders</div><h3>Single point of contact</h3><p>Main contact for internal and external stakeholders, keeping communication clear and resolving issues quickly through the project.</p></div>
+    <div class="card"><div class="k">Release</div><h3>A clean launch</h3><p>Oversaw the final release stages with every party involved, for a smooth launch that met both technical standards and business goals.</p></div>
+  </div>
+</div></section>
+
+<section class="band zone" id="flow"><div class="wrap two">
+  <div>
+    <h2>The flow users got</h2>
+    <p>At checkout, Telkomsel appears as a payment option. One tap on "1-tap buy" charges the purchase to the phone's credit, and an SMS from TSEL-GOOGLE confirms the amount, tax included.</p>
+    <p class="mute small">Screens shown are from a later version of the service. More on <a href="https://www.telkomsel.com/games/googleplay-dcb">Telkomsel's product page</a>.</p>
+  </div>
+  <ol class="tl">
+    <li><span class="d">Step 1</span><br>Pick an app or in-app item on Google Play.</li>
+    <li><span class="d">Step 2</span><br>Choose Telkomsel as the payment method.</li>
+    <li><span class="d">Step 3</span><br>Tap "1-tap buy": the price is charged to phone credit.</li>
+    <li><span class="d">Step 4</span><br>Get an SMS receipt with the final amount.</li>
+  </ol>
+</div></section>
+
+<section class="band" id="impact"><div class="wrap">
+  <h2>Impact</h2>
+  <div class="nums" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">
+    <div class="stat"><div class="n">~2B IDR/day</div><div class="d">New revenue stream for Telkomsel</div></div>
+    <div class="stat"><div class="n">Millions</div><div class="d">of Telkomsel users with a new way to pay on Google Play</div></div>
+    <div class="stat"><div class="n">Early mover</div><div class="d">Positioned Telkomsel as a pioneer in mobile payment integration in the region</div></div>
+  </div>
+</div></section>
+
+<section class="band zone" id="lessons"><div class="wrap">
+  <h2>What I took from it</h2>
+  <div class="craft">
+    <div><b>Know every moving part</b><span>Integrating many internal and external systems takes a real map of what each one does and how they talk. Careful planning, and room to adapt.</span></div>
+    <div><b>Collaboration is a tool</b><span>Each team brought expertise the project needed. Respect and shared context made the work faster, not slower.</span></div>
+    <div><b>One shared goal</b><span>Business, tech and vendors moved together once everyone aligned on the same outcome. Clear communication did most of the work.</span></div>
+  </div>
+  <p style="margin-top:26px">These habits are the same ones I use today as a product manager: find the real goal, line people up behind it, and ship.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p class="big"><a href="../#work">← More work from Fuad Fajri</a></p>
+  <div class="ask" style="margin-bottom:30px"><a class="btn" href="mailto:fuadfajri@gmail.com">Email me</a><a class="btn ghost" href="../cv/fuad-fajri-cv.pdf">Download CV (PDF)</a></div>
+  <div class="row"><span><a href="https://linkedin.com/in/fuadfajri/">linkedin.com/in/fuadfajri</a> · Bali, Indonesia</span><div class="themes" role="group" aria-label="Skin"></div><span class="b88" aria-hidden="true"><span>Made with HTML</span><span>Best viewed any browser</span></span></div>
+</div></footer>
+
+</body>
+</html>
