@@ -11,7 +11,12 @@
 <meta property="og:type" content="website">
 
 
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/theme.js" defer></script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
@@ -19,11 +24,12 @@
 <nav><div class="wrap">
   <a class="home" href="../">← Fuad Fajri</a>
   <a href="#problem">Problem</a><a href="#research">Research</a><a href="#focus">Focus</a><a href="#decisions">Decisions</a><a href="#craft">Craft</a><a href="#delivery">Delivery</a><a href="#reflection">Reflection</a>
+  <div class="themes" role="group" aria-label="Colour theme"></div>
 </div></nav>
 
-<header class="band"><div class="wrap hero">
+<header class="band top"><div class="wrap hero">
   <div>
-    <p class="mute small" style="margin-bottom:10px">Product case study · iOS · Live on the App Store</p>
+    <p class="kick">Product case study · iOS · Live on the App Store</p>
     <h1>A Day: a camera for things you only need to see once</h1>
     <p class="lede">How a four-person team turned an Apple Developer Academy capstone into a shipped, privacy-first iPhone app, and the product calls that kept it simple.</p>
     <dl class="facts">
@@ -184,8 +190,8 @@
 </div></section>
 
 <footer class="band"><div class="wrap">
-  <div><b style="font-size:20px">Fuad Fajri</b><br><span class="mute small">Product &amp; Technical Project Manager · Bali, Indonesia</span></div>
-  <div class="small"><a href="mailto:fuadfajri@gmail.com">fuadfajri@gmail.com</a> · <a href="https://linkedin.com/in/fuadfajri/">linkedin.com/in/fuadfajri</a></div>
+  <p class="big"><a href="../">← More from Fuad Fajri</a></p>
+  <div class="row"><span><a href="mailto:fuadfajri@gmail.com">fuadfajri@gmail.com</a> · <a href="https://linkedin.com/in/fuadfajri/">linkedin.com/in/fuadfajri</a> · Bali, Indonesia</span><span class="b88" aria-hidden="true"><span>Made with HTML</span><span>Best viewed any browser</span></span></div>
 </div></footer>
 
 </body>
