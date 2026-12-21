@@ -66,7 +66,7 @@ nav a:hover{text-decoration:underline;color:var(--ink)}
 .kick{font-size:15px;font-style:italic;color:var(--mute);margin:0 0 10px}
 .chrome{background:linear-gradient(180deg,#f9fbfd 0%,#b5c0cc 38%,#3d4a5a 50%,#9aa8b8 62%,#eef2f6 78%,#7e8b9a 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.5px #2e3a49;filter:drop-shadow(3px 4px 0 rgba(11,26,46,.18))}
-h1.name{font-size:clamp(50px,8vw,104px);line-height:1}
+h1.name{font-size:clamp(40px,6vw,76px);line-height:1}
 .lede{font-size:clamp(18px,1.7vw,21px);line-height:1.5;color:#26384f;margin:20px 0 28px;max-width:36ch}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 26px;border-block:1px solid var(--line);padding:18px 0;margin:0 0 26px}
 .facts dt{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
@@ -221,3 +221,35 @@ footer .btn.ghost,footer .btn.ghost:hover{color:var(--ink)}
 .steps div{padding:18px;border-radius:16px;background:linear-gradient(#fff,#eef2f6);border:1px solid var(--line)}
 .steps b{display:block;font:18px var(--head);color:var(--K);margin-bottom:6px}
 @media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* Pixel portrait + small motion. Everything below stays still under Reduce Motion. */
+.profile .photo img{image-rendering:pixelated}
+.profile{overflow:visible}
+.profile>.titlebar{border-radius:18px 18px 0 0}
+.profile .tw{position:absolute;color:var(--M);font-size:26px;line-height:1;pointer-events:none;z-index:2;text-shadow:0 0 10px #fff}
+.profile .tw.a{left:-14px;top:22%}.profile .tw.b{right:-12px;top:8%;font-size:20px}.profile .tw.c{right:12%;bottom:-14px;font-size:18px}
+.btn::before{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);pointer-events:none}
+.caret{display:inline-block;width:.55em;height:1em;vertical-align:-.12em;margin-left:2px;background:currentColor;opacity:.6}
+.elsewhere{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px;margin:0 0 18px}
+.elsewhere b{font-weight:normal;opacity:.75}
+@media(prefers-reduced-motion:no-preference){
+  .btn:hover::before{animation:shine .7s ease-out}
+  @keyframes shine{to{left:130%}}
+  .profile .tw{animation:twinkle 2.8s ease-in-out infinite}
+  .profile .tw.b{animation-delay:.9s}.profile .tw.c{animation-delay:1.7s}
+  @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(25deg)}}
+  .caret{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+}
+/* Smaller, proportional profile card */
+.profile{max-width:290px;justify-self:center}
+.profile .photo{aspect-ratio:1/1}
+.profile .photo img{object-position:50% 18%}
+.profile dl{font-size:13.5px;padding:8px 16px 12px}
+.profile dl div{grid-template-columns:5.8em minmax(0,1fr)}
+@media(max-width:860px){.profile{max-width:290px}}
+/* Homepage hero: text and card as one centred group, no empty middle */
+.top .hero.me{max-width:960px;grid-template-columns:minmax(0,1fr) 290px;gap:clamp(28px,5vw,64px)}
+.top .hero.me .lede{max-width:44ch}
+.top .hero.me .profile{justify-self:end}
+@media(max-width:860px){.top .hero.me{grid-template-columns:minmax(0,1fr)}.top .hero.me .profile{justify-self:center}}
