@@ -248,3 +248,8 @@ footer .btn.ghost,footer .btn.ghost:hover{color:var(--ink)}
 .profile dl{font-size:13.5px;padding:8px 16px 12px}
 .profile dl div{grid-template-columns:5.8em minmax(0,1fr)}
 @media(max-width:860px){.profile{max-width:290px}}
+/* Homepage hero: text and card as one centred group, no empty middle */
+.top .hero.me{max-width:960px;grid-template-columns:minmax(0,1fr) 290px;gap:clamp(28px,5vw,64px)}
+.top .hero.me .lede{max-width:44ch}
+.top .hero.me .profile{justify-self:end}
+@media(max-width:860px){.top .hero.me{grid-template-columns:minmax(0,1fr)}.top .hero.me .profile{justify-self:center}}
