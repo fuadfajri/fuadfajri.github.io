@@ -57,6 +57,10 @@ nav a:hover{text-decoration:underline;color:var(--ink)}
 .skin li button:hover,.skin li button:focus-visible{background:#eef2f6}
 .skin li .dot{width:14px;height:14px}
 @media(max-width:900px){nav{position:static}}
+/* Phones: one row. Links that don't fit scroll sideways, fading at the edge. */
+@media(max-width:600px){nav .wrap{flex-wrap:nowrap;gap:0 10px;padding-block:8px;font-size:14px;overflow-x:auto;scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 20px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 20px),transparent)}
+  nav .wrap::-webkit-scrollbar{display:none}nav .home{font-size:15px}nav a{padding-block:6px;white-space:nowrap}}
 
 /* Hero */
 .top{position:relative;overflow:hidden;
@@ -194,7 +198,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-item
 .profile dl div:last-child{border-bottom:0}
 .profile dt{color:var(--mute);font-style:italic}
 .profile dd{margin:0;font-weight:bold}
-.live{color:#178a3a}.live::before{content:"● "}
+.live{color:#137a33}.live::before{content:"● "}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
 .chip{display:inline-flex;align-items:baseline;gap:8px;padding:8px 14px;border-radius:12px;text-decoration:none;color:var(--ink);font-size:14px;
   background:linear-gradient(#fff,#e3e9f0);border:1px solid var(--line);box-shadow:inset 0 1px 0 #fff,0 3px 8px rgba(11,26,46,.08)}
